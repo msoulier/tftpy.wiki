@@ -1,3 +1,3 @@
-h1. TFTPy
-
 p. The TFTPy homepage is "here":http://tftpy.sf.net, although github is no slouch for useful information.
+
+p. I'll put more here as I add documentation. It's coming...really. 

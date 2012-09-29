@@ -1,19 +1,10 @@
-<html>
-    <head>
-        <title>TFTPy - A Pure Python TFTP Protocol Implementation</title>
-        <link href="main.css" name="main" type="text/css" rel="stylesheet" />
-    </head>
-    <body>
-    <div class="banner">
-        <h1>TFTPy - A Pure Python TFTP Protocol Implementation</h1>
-    </div>
-    <div class="content">
-        <a name="about" />
-        <h2>About TFTPy</h2>
-        <p>
-            TFTPy is a pure Python implementation of the
-            <a href="http://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol">Trivial FTP protocol</a>.
-        </p>
+h1. TFTPy - A Pure Python TFTP Protocol Implementation
+
+h2. About TFTPy
+
+p. TFTPy is a pure Python implementation of the
+Trivial File Transfer Protocol:http://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol
+
         <p>
             I wrote it because the VoIP company that I work for uses TFTP to
             pull firmware loads for our sets, and at times when this doesn't

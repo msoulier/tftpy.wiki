@@ -2,28 +2,21 @@ h1. TFTPy - A Pure Python TFTP Protocol Implementation
 
 h2. About TFTPy
 
-p. TFTPy is a pure Python implementation of the
-"Trivial File Transfer Protocol":http://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol
+p. TFTPy is a pure Python implementation of the "Trivial File Transfer Protocol":http://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol
 
-        <p>
-            I wrote it because the VoIP company that I work for uses TFTP to
-            pull firmware loads for our sets, and at times when this doesn't
-            work we use a Windows-based diagnostic tool to troubleshoot the
-            connection.
-        </p>
-        <p>
-            As all of the computers in my home run some flavour of <a
-            href="http://en.wikipedia.org/wiki/Linux">Linux</a> or <a
-            href="http://en.wikipedia.org/wiki/Freebsd">FreeBSD</a>, this tool
-            wasn't much use to me, so I started one of my own.  I decided to
-            use <a href="http://www.python.org">Python</a> since it's
-            comfortable and available for the platforms that I care about, and
-            was surprised to not find a pre-existing TFTP library for it. So,
-            I wrote one, and here it is.  It's not 1.0 yet, but downloading is
-            production-ready IMHO, as some of the people using it tell me.
-        </p>
+p. I wrote it because the VoIP company that I work for uses TFTP to pull
+firmware loads for our sets, and at times when this doesn't work we use a
+Windows-based diagnostic tool to troubleshoot the connection.
 
-        <a name="features" />
+p. As all of the computers in my home run some flavour of
+"Linux":http://en.wikipedia.org/wiki/Linux or
+"FreeBSD":http://en.wikipedia.org/wiki/Freebsd, this tool wasn't much use to
+me, so I started one of my own.  I decided to use
+"Python":http://www.python.org since it's comfortable and available for the
+platforms that I care about, and was surprised to not find a pre-existing TFTP
+library for it. So, I wrote one, and here it is.  It's not 1.0 yet, but
+downloading is production-ready IMHO, as some of the people using it tell me.
+
         <h2>Features</h2>
         <p>At this time, it supports the following RFCs:
         <ul>

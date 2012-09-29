@@ -1,3 +1,5 @@
 p. The TFTPy homepage is "here":http://tftpy.sf.net, although github is no slouch for useful information.
 
 p. The main site has the sphinx-generated API docs.
+
+<h1>Does raw html work?</h1>

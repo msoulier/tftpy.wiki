@@ -169,11 +169,6 @@
             <a href="http://sphinx.pocoo.org/">Sphinx project</a>. The current
             ones are <a href="http://tftpy.sf.net/sphinx/index.html">here</a>.
         </p>
-
-        <hr />
-
-        <p>Last updated: May 10, 2010.</p>
-        <p><a href="wiki/test.html">test html link</a></p>
     </div>
     </body>
 </html>

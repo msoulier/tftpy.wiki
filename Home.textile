@@ -17,6 +17,24 @@ p. At this time, it supports the following RFCs:
     * "2348":http://www.faqs.org/rfcs/rfc2348.html TFTP Blocksize Option
     * "2349":http://www.faqs.org/rfcs/rfc2349.html TFTP Timeout Interval and Transfer Size Options (just the tsize option right now)
 
+h2. Installing
+
+h3. Linux
+
+```
+which python pip || sudo apt-get python python-pip
+sudo pip install tftpy
+tftp_server.py -r . --debug
+```
+
+h3. Windows
+```
+#tip: get pip via manual installation or via https://chocolatey.org/, or execute 
+#as an admin: c:/ProgramData/chocolatey/bin/choco install sudo python pip
+pip install tftpy
+tftp_server.py -r . --debug #(note that /python*/Scripts has to be in PATH env variable)
+```
+
 h2. Future Plans
 
 p. I do have plans for this code before a 1.0 release, including the following:

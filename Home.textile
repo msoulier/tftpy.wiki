@@ -28,6 +28,7 @@ tftp_server.py -r . --debug
 ```
 
 h3. Windows
+
 ```
 #tip: get pip via manual installation or via https://chocolatey.org/, or execute 
 #as an admin: c:/ProgramData/chocolatey/bin/choco install sudo python pip
